@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gestión de Grupos</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+  <div class="container">
+
+    <header class="header">
+
+      <h1>🏁 Gestión de Grupos</h1>
+
+      <nav>
+        <a href="index.html">Equipos</a>
+        <a href="grupos.html">Grupos</a>
+        <a href="sorteos.html">Sorteos</a>
+      </nav>
+
+    </header>
+
+
+    <!-- FORMULARIO -->
+
+    <section class="card">
+
+      <h2>Registrar Grupo</h2>
+
+      <form id="formGrupo">
+
+        <div class="form-grid">
+
+          <div>
+            <label>Nombre</label>
+
+            <input
+              type="text"
+              id="nombre"
+              placeholder="Grupo A"
+              required
+            >
+          </div>
+
+
+          <div>
+            <label>Descripción</label>
+
+            <input
+              type="text"
+              id="descripcion"
+              placeholder="Grupo del Mundial"
+              required
+            >
+          </div>
+
+        </div>
+
+        <button type="submit" class="btn">
+          Guardar Grupo
+        </button>
+
+      </form>
+
+      <p id="mensaje"></p>
+
+    </section>
+
+
+    <!-- TABLA -->
+
+    <section class="card">
+
+      <h2>Grupos Registrados</h2>
+
+      <div class="table-container">
+
+        <table>
+
+          <thead>
+
+            <tr>
+              <th>Nombre</th>
+              <th>Descripción</th>
+              <th>Acciones</th>
+            </tr>
+
+          </thead>
+
+          <tbody id="tablaGrupos"></tbody>
+
+        </table>
+
+      </div>
+
+    </section>
+
+  </div>
+
+  <script src="grupos.js"></script>
+
+</body>
+</html>

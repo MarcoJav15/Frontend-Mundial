@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sorteos Mundial</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+      <h1>🏆 Sorteos Mundial</h1>
+
+      <nav>
+        <a href="index.html">Equipos</a>
+        <a href="grupos.html">Grupos</a>
+        <a href="sorteos.html">Sorteos</a>
+      </nav>
+
+    </header>
+
+
+    <!-- GENERAR -->
+
+    <section class="card">
+
+      <h2>Generar Sorteo</h2>
+
+
+      <div class="form-grid">
+
+        <div>
+
+          <label>Cantidad de grupos</label>
+
+          <input
+            type="number"
+            id="cantidadGrupos"
+            placeholder="Ej: 4"
+            min="2"
+          >
+
+        </div>
+
+      </div>
+
+
+      <div class="acciones-sorteo">
+
+        <button
+          id="btnPreview"
+          class="btn"
+        >
+          Generar Vista Previa
+        </button>
+
+
+        <button
+          id="btnGuardar"
+          class="btn btn-guardar"
+          disabled
+        >
+          Guardar Sorteo
+        </button>
+
+      </div>
+
+
+      <p id="mensaje"></p>
+
+    </section>
+
+
+    <!-- RESULTADO -->
+
+    <section class="card">
+
+      <h2>Vista Previa Grupos</h2>
+
+      <div
+        id="contenedorGrupos"
+        class="grupos-grid"
+      ></div>
+
+    </section>
+
+
+    <!-- HISTORIAL -->
+
+    <section class="card">
+
+      <h2>Historial de Sorteos</h2>
+
+      <div id="historial"></div>
+
+    </section>
+
+  </div>
+
+  <script src="sorteos.js"></script>
+
+</body>
+</html>

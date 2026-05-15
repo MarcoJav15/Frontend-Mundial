@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gestor Mundial</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+      <h1>⚽ Gestor de Equipos Mundial</h1>
+
+      <nav>
+  <a href="index.html">Equipos</a>
+  <a href="grupos.html">Grupos</a>
+  <a href="sorteos.html">Sorteos</a>
+</nav>
+
+    </header>
+
+
+    <!-- FORMULARIO -->
+
+    <section class="card">
+
+      <h2>Registrar Equipo</h2>
+
+      <form id="formEquipo">
+
+        <div class="form-grid">
+
+          <div>
+            <label>País</label>
+
+            <input
+              type="text"
+              id="pais"
+              placeholder="Ej: Brasil"
+              required
+            >
+          </div>
+
+
+          <div>
+            <label>Código FIFA</label>
+
+            <input
+              type="text"
+              id="codigo_fifa"
+              placeholder="BRA"
+              maxlength="3"
+              required
+            >
+          </div>
+
+
+          <div>
+            <label>Director Técnico</label>
+
+            <input
+              type="text"
+              id="director_tecnico"
+              placeholder="Ej: Ancelotti"
+              required
+            >
+          </div>
+
+
+          <div>
+            <label>Ranking FIFA</label>
+
+            <input
+              type="number"
+              id="ranking_fifa"
+              placeholder="1"
+              required
+            >
+          </div>
+
+
+          <div>
+            <label>Cantidad Jugadores</label>
+
+            <input
+              type="number"
+              id="jugadores"
+              placeholder="26"
+              required
+            >
+          </div>
+
+        </div>
+
+        <button type="submit" class="btn">
+          Guardar Equipo
+        </button>
+
+      </form>
+
+      <p id="mensaje"></p>
+
+    </section>
+
+
+    <!-- TABLA -->
+
+    <section class="card">
+
+      <h2>Equipos Registrados</h2>
+
+      <div class="table-container">
+
+        <table>
+
+          <thead>
+
+            <tr>
+              <th>País</th>
+              <th>FIFA</th>
+              <th>DT</th>
+              <th>Ranking</th>
+              <th>Jugadores</th>
+              <th>Acciones</th>
+            </tr>
+
+          </thead>
+
+          <tbody id="tablaEquipos"></tbody>
+
+        </table>
+
+      </div>
+
+    </section>
+
+  </div>
+
+  <script src="equipos.js"></script>
+
+</body>
+</html>
